@@ -50,7 +50,7 @@ I enjoy solving problems through code, exploring new technologies, and developin
 
 ## 🚀 Featured Projects
 
-### 🏪 Counterly POS
+### 🏪 Tillora POS
 A Point of Sale and business management system designed to help businesses manage their daily operations.
 
 - Sales and billing management
