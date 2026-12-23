@@ -60,7 +60,7 @@ A Point of Sale and business management system designed to help businesses manag
 
 **Technologies:** React, Node.js, Express.js, MySQL
 
-### 🍔 Food99
+### 🍔 RasaGo
 A restaurant ordering and management application.
 
 - Online food ordering functionality
